@@ -1,4 +1,4 @@
-﻿# "go to google news", "open youtube", "pull up the weather" -> opens it in your PERSONAL Chrome
+# "go to google news", "open youtube", "pull up the weather" -> opens it in your PERSONAL Chrome
 # Add more sites in john_sites.py (name: web address)
 os: windows
 -
