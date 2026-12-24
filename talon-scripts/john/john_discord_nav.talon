@@ -1,0 +1,21 @@
+# Shared conversational navigation
+app.name: Discord
+-
+^(go to | switch to | open | take me to | bring up | show me) <user.text>$: user.john_reason("go to {text}")
+^[no | nope | actually] [the] (other | different | previous) server$: user.john_reason("the other server")
+^(no I meant | I meant | no try) <user.text>$: user.john_reason("I meant {text}")
+^(on server | use server) <user.text>$: user.john_reason("use server {text}")
+^try again$: user.john_reason("try again")
+^[hey] [can you | could you | would you | please | I want to | I'd like to | let's] [just] (get me to | head to | head over to | go over to | jump to | switch over to | bring me to | pull up | let me see | take me over to) <user.text>$: user.john_reason("go to {text}")
+^(can you | could you | would you | please | I want to | I'd like to | let's) [just] (go to | open | take me to | switch to | show me) <user.text>$: user.john_reason("go to {text}")
+^[pick | choose | go with | try] [the] first (one | option)$: user.john_reason("first one")
+^[pick | choose | go with | try] [the] second (one | option)$: user.john_reason("second one")
+^[pick | choose | go with | try] [the] third (one | option)$: user.john_reason("third one")
+(next server | server down): key(ctrl-alt-down)
+(previous server | last server | server up): key(ctrl-alt-up)
+(next channel | channel down): key(alt-down)
+(previous channel | last channel | channel up): key(alt-up)
+(next unread | unread channel): key(alt-shift-down)
+(quick switch | find server | find channel): key(ctrl-k)
+^(show servers | list servers | server list | server numbers | show server names | show me my servers | label servers | which servers are these)$: user.john_reason("show server names")
+^server <number_small>$: user.john_reason("server {number_small}")
